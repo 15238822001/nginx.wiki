@@ -19,5 +19,5 @@ A/B测试流程
 
 
 
-
+![CI](file:///C:/Users/liusha/Desktop/0.jpg)
 
